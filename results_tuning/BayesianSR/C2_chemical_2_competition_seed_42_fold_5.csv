@@ -1,0 +1,39 @@
+[
+  {
+    "model_id": 0,
+    "algorithm": "BayesianSymbolicRegression",
+    "dataset": "chemical_2_competition",
+    "scenario": "C2",
+    "operator_class": "C2",
+    "fold": 5,
+    "seed": 42,
+    "n_samples": 711,
+    "n_train": 569,
+    "n_test": 142,
+    "n_features": 57,
+    "status": "success",
+    "error": null,
+    "expression": "((((((x50 * _a29_) - x17) + x31) * (exp(exp(log(_a27_))) * (_a96_ - (x32 * (x4 + ((x43 - _a107_) ** _a53_)))))) * x49) / x14)",
+    "complexity": 28,
+    "mse_train": 0.047298269710102016,
+    "mse_test": 0.050101798387563616,
+    "r2_train": 0.5816844249584647,
+    "r2_test": 0.5649589048122599,
+    "runtime_seconds": 120.83667380000406,
+    "mcmc_steps": 871,
+    "mdl_energy": -26.68193864200748,
+    "operators": [
+      "+",
+      "-",
+      "*",
+      "/",
+      "**",
+      "exp",
+      "log",
+      "sqrt"
+    ],
+    "max_evaluations": 10000,
+    "max_time_seconds": 120.0,
+    "n_external_test": 355
+  }
+]

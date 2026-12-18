@@ -1,0 +1,39 @@
+[
+  {
+    "model_id": 0,
+    "algorithm": "BayesianSymbolicRegression",
+    "dataset": "nikuradse_1",
+    "scenario": "C2",
+    "operator_class": "C2",
+    "fold": 2,
+    "seed": 45,
+    "n_samples": 230,
+    "n_train": 184,
+    "n_test": 46,
+    "n_features": 2,
+    "status": "success",
+    "error": null,
+    "expression": "(((_a3_ + log_Re) ** (((exp(_a4_) / log_Re) ** (_a4_ ** (log_Re + sqrt(_a1_)))) - ((log(r_k) * _a3_) + (_a1_ / exp((log_Re / _a1_)))))) / _a1_)",
+    "complexity": 29,
+    "mse_train": 0.000841168021712416,
+    "mse_test": 0.0014406547674860111,
+    "r2_train": 0.9753410892604683,
+    "r2_test": 0.9598522582462752,
+    "runtime_seconds": 120.27567059999978,
+    "mcmc_steps": 1516,
+    "mdl_energy": -363.911598329698,
+    "operators": [
+      "+",
+      "-",
+      "*",
+      "/",
+      "**",
+      "exp",
+      "log",
+      "sqrt"
+    ],
+    "max_evaluations": 10000,
+    "max_time_seconds": 120.0,
+    "n_external_test": 132
+  }
+]
