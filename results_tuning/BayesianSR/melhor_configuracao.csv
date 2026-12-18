@@ -1,0 +1,5 @@
+Dataset,Classe,Seed,Fold,MSE de teste,R2 de teste,Complexidade,Equação
+chemical_2_competition,C2,44,4,0.041069,0.688058,21,"((sqrt(((((sqrt(x31) / x16) ** _a28_) + ((_a38_ ** (_a54_ + _a74_)) * x31)) * x49)) ** _a25_) * _a57_)"
+friction_dyn_one-hot,C1,43,5,0.000021,0.897881,29,"(((exp_c - ((_a25_ * exp_f) + (v_rel - exp_b))) + (((_a17_ / p_rel) / _a24_) + ((((_a26_ + exp_a) - _a7_) * exp_d) + _a7_))) * (_a26_ / _a15_))"
+nasa_battery_1_10min,C1,42,5,514.443787,0.996700,29,"(((_a10_ * ((_a2_ / initialCapacity) - Voltage0)) + (((_a9_ + DeltaVoltage3) - (_a11_ / (Temperature10 * (DeltaVoltage3 - _a8_)))) / Voltage10)) * (((_a4_ / dischargeCycles) - _a7_) - dischargeCycles))"
+nikuradse_1,C2,42,3,0.000408,0.988567,28,"((log(((((_a1_ ** log_Re) * r_k) / log(log_Re)) + _a4_)) + sqrt(sqrt(((((log_Re / (_a1_ ** _a3_)) * sqrt(_a4_)) + _a1_) / r_k)))) * _a4_)"
