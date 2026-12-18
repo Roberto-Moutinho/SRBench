@@ -1,0 +1,35 @@
+[
+  {
+    "model_id": 0,
+    "algorithm": "BayesianSymbolicRegression",
+    "dataset": "nasa_battery_1_10min",
+    "scenario": "C1",
+    "operator_class": "C1",
+    "fold": 4,
+    "seed": 46,
+    "n_samples": 504,
+    "n_train": 403,
+    "n_test": 101,
+    "n_features": 6,
+    "status": "success",
+    "error": null,
+    "expression": "((((((_a7_ * Voltage10) * dischargeCycles) + (_a2_ + ((((_a9_ / initialCapacity) / (initialCapacity + _a6_)) / (Voltage10 * _a10_)) - dischargeCycles))) * (_a10_ / DeltaVoltage3)) * Voltage10) - dischargeCycles)",
+    "complexity": 29,
+    "mse_train": 1277.336200495298,
+    "mse_test": 1794.0728012212387,
+    "r2_train": 0.9908748298017175,
+    "r2_test": 0.9884230690534818,
+    "runtime_seconds": 120.13988890000019,
+    "mcmc_steps": 1320,
+    "mdl_energy": 2045.0642557232745,
+    "operators": [
+      "+",
+      "-",
+      "*",
+      "/"
+    ],
+    "max_evaluations": 10000,
+    "max_time_seconds": 120.0,
+    "n_external_test": 132
+  }
+]

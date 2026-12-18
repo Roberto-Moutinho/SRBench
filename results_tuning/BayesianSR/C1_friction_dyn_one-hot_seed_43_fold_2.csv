@@ -1,0 +1,35 @@
+[
+  {
+    "model_id": 0,
+    "algorithm": "BayesianSymbolicRegression",
+    "dataset": "friction_dyn_one-hot",
+    "scenario": "C1",
+    "operator_class": "C1",
+    "fold": 2,
+    "seed": 43,
+    "n_samples": 1009,
+    "n_train": 807,
+    "n_test": 202,
+    "n_features": 17,
+    "status": "success",
+    "error": null,
+    "expression": "(((((((_a14_ / p_rel) + (exp_b - _a5_)) + (exp_c - (T_0 * (_a21_ * _a5_)))) + ((p_rel - _a18_) * exp_d)) + _a32_) * _a32_) - (exp_l * _a12_))",
+    "complexity": 29,
+    "mse_train": 3.3134509578596535e-05,
+    "mse_test": 3.069790653226067e-05,
+    "r2_train": 0.8313861411394848,
+    "r2_test": 0.8287258303056577,
+    "runtime_seconds": 120.08383809999941,
+    "mcmc_steps": 1232,
+    "mdl_energy": -2979.566337477193,
+    "operators": [
+      "+",
+      "-",
+      "*",
+      "/"
+    ],
+    "max_evaluations": 10000,
+    "max_time_seconds": 120.0,
+    "n_external_test": 1007
+  }
+]
